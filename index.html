@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proyecto de Precálculo - Pendiente</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="portada">
+    <div class="portada-container">
+      <img
+        src="assets/portada.jpg"
+        alt="Proyecto de Precálculo"
+        class="portada-img"
+      />
+      <div class="overlay">
+        <h1>Simulador de Pendiente</h1>
+        <p>Explora cómo funciona la pendiente en carreteras reales</p>
+        <button class="btn-simulador">Inicio de Simulación</button>
+      </div>
+    </div>
+
+    <script>
+      document.querySelector(".btn-simulador").addEventListener("click", () => {
+        window.location.href = "simulator.html";
+      });
+    </script>
+  </body>
+</html>
